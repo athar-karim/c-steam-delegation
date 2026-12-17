@@ -35,7 +35,7 @@ When delegated work arrives late, the person who did it usually takes the blame.
 | **Guided Questions** | Whose fault late work is, whether the kit has made a difference, which managers hand over well, whether senior people do junior work and where feedback stalls. |
 | **Definitions and Method** | Every measure, rule and assumption on one page. |
 
-**Screens in the demo:** Overview · The Six Elements · Time Split · Assigners · Executors · Task Log · Pre-Start Check · Definitions and Method
+**Screens in the Demo:** Overview · The Six Elements · Time Split · Assigners · Executors · Task Log · Pre-Start Check · Definitions and Method
 
 ## How It Works
 
@@ -99,4 +99,4 @@ There is no install or build step. All data is embedded in `index.html` and the 
 | [key-person-capacity](https://github.com/athar-karim/key-person-capacity) | Key-Person Capacity Check | [Open](https://athar-karim.github.io/key-person-capacity/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
