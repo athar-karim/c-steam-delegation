@@ -37,6 +37,17 @@ When delegated work arrives late, the person who did it usually takes the blame.
 
 **Screens in the Demo:** Overview · The Six Elements · Time Split · Assigners · Executors · Task Log · Pre-Start Check · Definitions and Method
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **On-Time Delivery Rate** | Share of delegated tasks delivered on time, shown by hand-over completeness and with and without each of the six elements. |
+| **Rework Rounds** | Rework rounds on tasks with and without each C-STEAM element. |
+| **Senior Share of Time Against Target** | The senior share of time compared with target, by scenario. |
+| **Senior Overrun by Assigner** | Senior overrun grouped by the person who assigned the task. |
+| **Tasks More Than 10 Points Over Target** | Tasks whose senior share of time is more than 10 points over target. |
+| **Raw vs Fair On-Time Rate** | Executor on-time rates before and after adjusting for hand-over completeness. |
+
 ## How It Works
 
 ```text
